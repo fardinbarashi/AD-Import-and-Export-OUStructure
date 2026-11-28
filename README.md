@@ -46,8 +46,6 @@ Only OUs are copied, not users, groups, computers or GPO links. The export only 
 .\Import-OUStructure.ps1 -Path C:\temp\OU-Structure_Contoso.csv
 ```
 
-> Start scripts with `.\`, since PowerShell does not run scripts from the current folder without a path.
-
 Example output:
 
 ```text
@@ -100,9 +98,7 @@ The file is semicolon-delimited UTF-8 with BOM, so Excel shows characters like Ã
 
 ### Notes
 
-- OU names with special characters are supported.
 - Protected OUs cannot be deleted until protection is removed with `Set-ADOrganizationalUnit -ProtectedFromAccidentalDeletion $false`.
-- Files from the earlier Swedish version (`OU-Struktur_*.csv`) can still be imported.
 - The CSV describes your directory, so keep it out of the repository.
 
 ---
